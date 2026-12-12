@@ -1,9 +1,27 @@
+//like pattern --> *****
 #include<stdio.h>
+#include<stdlib.h>
+
+void Pattern(int iNo)
+{
+ int icnt= 0;
+    
+    for(icnt  = 1; icnt <= iNo; icnt++)
+    {
+        printf("*\t");
+    }
+
+}
 
 int main()
 {
+    int iValue = 0;
+    
+    printf("Enter thr frequency : \n");
+    scanf("%d",&iValue);
 
-    printf("Jay Ganesh.../n");
+    Pattern(iValue);
 
-    return 0;
+    return EXIT_SUCCESS;
+
 }

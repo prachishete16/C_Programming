@@ -1,28 +1,34 @@
+/*
+     Input : 4
+     output: -4  -3  -2  -1  0 1  2 3 4
+*/
+
 #include<stdio.h>
 #include<stdlib.h>
 
-void CheckEven(int iNo)
+void Pattern(int iNo)
 {
-
-    if((iNo % 2 ) == 0)
-    {
-       printf("It is even number \n");
-    }
-    else
-    {
-      printf("It is odd number \n");
-    }
+  int icnt = 0;
+  for(icnt = -iNo;icnt <= 0;icnt++)  //O(N)
+  {
+    printf("%d\t",icnt);
+  }
+   
+  for(icnt = 1;icnt <= iNo;icnt++) //O(N)
+  {
+    printf("%d\t",icnt);
+  }
+  printf("\n");
 }
-
+//Time complexity: O(2N)
 int main()
 {
     int iValue = 0;
 
-    printf("Enter number : \n");
+    printf("Enter the value : \n");
     scanf("%d",&iValue);
 
-    CheckEven(iValue);
-
+    Pattern(iValue);
 
     return EXIT_SUCCESS;
 }

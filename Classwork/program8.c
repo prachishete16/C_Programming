@@ -1,34 +1,28 @@
-#include "Header.h"
+/*
+     Input : 4
+     output: -4  -3  -2  -1  0
+*/
 
-///////////////////////////////////////////////////////
-//
-//  Entry point of the application
-//
-///////////////////////////////////////////////////////
+#include<stdio.h>
+#include<stdlib.h>
 
+void Pattern(int iNo)
+{
+  int icnt = 0;
+  for(icnt = -iNo;icnt < 0;icnt++)
+  {
+    printf("%d\t",icnt);
+  }
+  printf("\n");
+}
 int main()
 {
-    int iValue1 =0, iValue2 = 0 , iResult = 0;
+    int iValue = 0;
 
-    printf("Enter First number:\n");
-   if(scanf("%d",&iValue1) != 1)
-   {
-     fprintf(stderr," Unable to procced as input is invalid\n");
+    printf("Enter the value : \n");
+    scanf("%d",&iValue);
 
-     return EXIT_FAILURE;
-   }
+    Pattern(iValue);
 
-    printf("Enter second number:\n");
-    if(scanf("%d",&iValue2) != 1)
-   {
-     fprintf(stderr," Unable to procced as input is invalid\n");
-
-     return EXIT_FAILURE;
-   }
-
-    iResult = Addition(iValue1, iValue2) ;   
-
-    printf(" Addition is :%d\n",iResult);  
-    
     return EXIT_SUCCESS;
 }

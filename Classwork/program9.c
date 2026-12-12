@@ -1,13 +1,31 @@
-#include"Header.h"
-#include<assert.h>
+/*
+     Input : 4
+     output: -4  -3  -2  -1 0
+*/
 
+#include<stdio.h>
+#include<stdlib.h>
+
+void Pattern(int iNo)
+{
+  int icnt = 0;
+  for(icnt = -iNo;icnt <= 0;icnt++)
+  {
+    printf("%d\t",icnt);
+  }
+  printf("\n");
+}
 int main()
 {
-    assert(Addition(10,11) == 22);
+    int iValue = 0;
 
-    assert(Addition(-10,20) == 10);
-    
-    assert(Addition(-10,-20) == -30);
+    printf("Enter the value : \n");
+    scanf("%d",&iValue);
+
+    Pattern(iValue);
 
     return EXIT_SUCCESS;
+
 }
+
+   
