@@ -1,26 +1,20 @@
-//like pattern --> *****
+/*
+     Input : 4
+     output: A B C D
+*/
+
 #include<stdio.h>
 #include<stdlib.h>
 
-void Pattern(int iNo)
-{
- int icnt= 0;
-    
-    for(icnt  = 1; icnt <= iNo; icnt++)
-    {
-        printf("%d\t",icnt);
-    }
-
-}
-
 int main()
 {
-    int iValue = 0;
-    
-    printf("Enter thr frequency : \n");
-    scanf("%d",&iValue);
+    int icnt = 0;
 
-    Pattern(iValue);
+    for(icnt = 65; icnt <= 90; icnt++)
+    {
+        printf("%c\n",icnt);
+    }
 
     return EXIT_SUCCESS;
+
 }

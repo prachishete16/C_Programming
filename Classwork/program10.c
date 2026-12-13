@@ -1,34 +1,19 @@
 /*
      Input : 4
-     output: -4  -3  -2  -1  0 1  2 3 4
+     output: A B C D
 */
 
 #include<stdio.h>
 #include<stdlib.h>
 
-void Pattern(int iNo)
-{
-  int icnt = 0;
-  for(icnt = -iNo;icnt <= 0;icnt++)  //O(N)
-  {
-    printf("%d\t",icnt);
-  }
-   
-  for(icnt = 1;icnt <= iNo;icnt++) //O(N)
-  {
-    printf("%d\t",icnt);
-  }
-  printf("\n");
-}
-//Time complexity: O(2N)
 int main()
 {
-    int iValue = 0;
+    char ch = '\0';
 
-    printf("Enter the value : \n");
-    scanf("%d",&iValue);
-
-    Pattern(iValue);
+    for(ch= 'A'; ch <= 'Z' ; ch++)
+    {
+        printf("%c\n",ch);
+    }
 
     return EXIT_SUCCESS;
 }

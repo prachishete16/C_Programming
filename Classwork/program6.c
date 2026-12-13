@@ -1,28 +1,20 @@
 /*
      Input : 4
-     output: 0  1  2 3  4  
+     output: A B C D
 */
 
 #include<stdio.h>
 #include<stdlib.h>
 
-void Pattern(int iNo)
-{
-  int icnt = 0;
-  for(icnt = 0;icnt <= iNo;icnt++)
-  {
-    printf("%d\t",icnt);
-  }
-  printf("\n");
-}
 int main()
 {
-    int iValue = 0;
+    int icnt = 0;
 
-    printf("Enter the value : \n");
-    scanf("%d",&iValue);
-
-    Pattern(iValue);
+    for(icnt = 65; icnt <= 90; icnt++)
+    {
+        printf("%d\t%c\n",icnt,icnt);
+    }
 
     return EXIT_SUCCESS;
+
 }

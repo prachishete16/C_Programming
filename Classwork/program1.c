@@ -1,23 +1,26 @@
-//like pattern --> *****
+/*
+     Input : 4
+     output: -4  -3  -2  -1 0
+*/
+
 #include<stdio.h>
 #include<stdlib.h>
 
 void Pattern(int iNo)
 {
- int icnt= 0;
-    
-    for(icnt  = 1; icnt <= iNo; icnt++)
-    {
-        printf("*\t");
-    }
-
+  int icnt = 0;
+  for(icnt = -iNo;icnt <= iNo;icnt++) //O(2N)
+  {
+    printf("%d\t",icnt);
+  }
+  printf("\n");
 }
-
+//Time complexity :O(2N)
 int main()
 {
     int iValue = 0;
-    
-    printf("Enter thr frequency : \n");
+
+    printf("Enter the value : \n");
     scanf("%d",&iValue);
 
     Pattern(iValue);
